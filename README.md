@@ -15,7 +15,7 @@ I received my Ph.D. and M.Phil. degrees in Civil and Environmental Engineering f
 
 I work on enhancing climate risk assessments and infrastructure resilience in built and environmental systems. I employ a combination of knowledge in physical processes, statistical models, computational statistics, and data-driven learning tools to advance our understanding of complex hydroclimate processes in a changing environment.
 
-I am passionate about <a href="https://nasa.github.io/Transform-to-Open-Science/" target="_blank">open science</a> and facilitating adapting <a href="https://www.go-fair.org/fair-principles/" target="_blank">FAIR</a> practices in conducting and publishing research studies.
+I am passionate about <a href="http://www.aaas.org/open-access-resources" target="_blank">open science</a> and facilitating adapting <a href="https://www.go-fair.org/fair-principles/" target="_blank">FAIR</a> practices in conducting and publishing research studies.
 
 ### Online Profiles 🌎
 
